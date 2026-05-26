@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Shooting Game </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1> 🏀 Basketball Canvas Challenge</h1>
+    <p>
+        ⬅️ ➡️ Move Player <br>
+    SPACEBAR → Shoot <br>
+    ⬆️ Increase Power <br>
+    ⬇️ Reduce Power
+    </p>
+
+    <canvas id="gameCanvas" width="1000" height="600"></canvas>
+
+    <!-- Crowd Sound -->
+    <audio id="crowdSound" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_c8c8a73467.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Score Sound -->
+    <audio id="scoreSound">
+        <source src="https://cdn.pixabay.com/audio/2022/03/10/audio_270cc0984f.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

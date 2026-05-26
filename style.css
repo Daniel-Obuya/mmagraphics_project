@@ -1,0 +1,17 @@
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+canvas{
+    background:linear-gradient(to bottom,#87CEEB,#f4a460);
+    border:4px solid white;
+    margin-top:20px;
+}
+
+h1{
+    color:orange;
+}
